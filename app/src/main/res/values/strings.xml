@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">AplicaciónDesarrollo2</string>
+    <string name="greetings">Hello</string>
+    <string-array name="historic_event_names">
+        <item>Fundación mítica de Roma</item>
+        <item>Inicio de la guerra del Peloponeso</item>
+        <item>Caída del Imperio Romano</item>
+        <item>Invasión árabe de la Península Ibérica</item>
+        <item>Primer ataque vikingo</item>
+        <item>Coronación de Carlomagno</item>
+        <item>Batalla de las Navas de Tolosa</item>
+        <item>Toma de Constantinopla</item>
+        <item>Conquista de Granada</item>
+        <item>Llegada de los europeos a América</item>
+        <item>Inicio de la Guerra de los 30 años</item>
+        <item>Fin de la dinastía Ming</item>
+        <item>Paz de Westfalia</item>
+        <item>Independencia de las 13 colonias</item>
+        <item>Revolución francesa</item>
+        <item>Congreso de Viena</item>
+        <item>Comuna de París</item>
+        <item>Revolución bolchevique</item>
+        <item>Fin de la I Guerra Mundial</item>
+        <item>Inicio de la Guerra Civil Española</item>
+        <item>Fin de la II Guerra Mundial</item>
+        <item>Comienzo de la III Guerra Mundial</item>
+    </string-array>
+    
+    <string-array name="historic_event_dates">
+        <item>9000 a.E.</item>
+        <item>753 a.C.</item>
+        <item>431 a.C.</item>
+        <item>476</item>
+        <item>711</item>
+        <item>789</item>
+        <item>800</item>
+        <item>1212</item>
+        <item>1453</item>
+        <item>1492</item>
+        <item>1492</item>
+        <item>1517</item>
+        <item>1524</item>
+        <item>1618</item>
+        <item>1644</item>
+        <item>1648</item>
+        <item>1714</item>
+        <item>1777</item>
+        <item>1789</item>
+        <item>1815</item>
+        <item>1871</item>
+        <item>1917</item>
+        <item>1918</item>
+        <item>1939</item>
+    </string-array>
+
+
+    <string-array name="historic_event_locations">
+        <item>Roma, Italia</item>
+        <item>Grecia</item>
+        <item>Roma, Italia</item>
+        <item>Península Ibérica</item>
+        <item>Escandinavia / Inglaterra</item>
+        <item>Aquisgrán, Imperio Carolingio</item>
+        <item>España</item>
+        <item>Constantinopla (Estambul, Turquía)</item>
+        <item>Granada, España</item>
+        <item>Bahamas, América</item>
+        <item>Europa central (Sacro Imperio Romano Germánico)</item>
+        <item>China</item>
+        <item>Europa (principalmente Alemania)</item>
+        <item>Estados Unidos</item>
+        <item>Francia</item>
+        <item>Viena, Austria</item>
+        <item>París, Francia</item>
+        <item>Rusia (San Petersburgo)</item>
+        <item>Europa</item>
+        <item>España</item>
+        <item>Europa</item>
+        <item>Mundo (hipotético)</item>
+        <item>Mundo (hipotético)</item>
+        <item>Mundo (hipotético)</item>
+    </string-array>
+
+
+
+</resources>
